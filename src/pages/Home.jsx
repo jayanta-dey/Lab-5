@@ -17,7 +17,7 @@ const CAROUSEL_SLIDES = [
     bg: 'linear-gradient(135deg,#0f172a 0%,#1e3a5f 100%)',
     sub: '👋 Welcome',
     title: "Hello, I'm Jayanta Dey",
-    desc: 'CSE Student | IT Audit | Data Management | Laravel Developer',
+    desc: 'CSE Graduate | IT Audit | Data Management | Laravel Developer',
     btn: null,
   },
   {
@@ -31,13 +31,13 @@ const CAROUSEL_SLIDES = [
     bg: 'linear-gradient(135deg,#1e293b 0%,#0e7490 100%)',
     sub: '📬 Get In Touch',
     title: "Let's Work Together",
-    desc: 'Open to internships, collaborations, and freelance projects.',
+    desc: 'Open to new roles and collaborations.',
     btn: null,
   },
 ]
 
 const Home = ({ onNavigate }) => {
-  const [alertMsg, setAlertMsg]       = useState('🚀 Welcome to my portfolio — currently available for internships!')
+  const [alertMsg, setAlertMsg]       = useState('🚀 Welcome to my portfolio!')
   const [showStats, setShowStats]     = useState(true)
   const [activeSlide, setActiveSlide] = useState(0)
   const [greeting, setGreeting]       = useState('')
@@ -134,7 +134,7 @@ const Home = ({ onNavigate }) => {
               <span style={{ color: 'var(--accent)' }}>Jayanta Dey</span>
             </h1>
             <p className="mt-3" style={{ color: 'var(--text-muted)', fontSize: '1.05rem', lineHeight: 1.7 }}>
-              CSE Student at North South University, passionate about{' '}
+              CSE graduate of North South University, passionate about{' '}
               <strong>IT Audit</strong>, <strong>Data Management</strong>, and{' '}
               <strong>Information Systems</strong>.
             </p>
@@ -156,7 +156,7 @@ const Home = ({ onNavigate }) => {
               <div style={{ fontSize: '4rem' }}>👨‍💻</div>
               <p className="mt-3 mb-1 fw-semibold">Open to Opportunities</p>
               <span className="badge" style={{ background: 'var(--accent)' }}>
-                ✅ Available for Internship
+                ✅ Available for Work
               </span>
             </div>
           </div>

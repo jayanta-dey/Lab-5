@@ -8,20 +8,20 @@ const projectsData = [
     tags: ['Python', 'ML', 'Pandas'],
     tagColors: ['bg-primary', 'bg-secondary', 'bg-dark'],
     details:
-      'Applies Random Forest & SVM classifiers on student survey data. Achieves ~85% prediction accuracy.',
-    outcome: 'Predicted mental health risk with high accuracy using student survey data.',
+      'Prepares student survey data and compares several scikit-learn models.',
+    outcome: 'Senior design project on early screening. It does not give a medical diagnosis.',
   },
   {
     id: 2,
     emoji: '📚',
     title: 'Learning Management System',
     description:
-      'Full-stack Laravel & MySQL based LMS for managing courses, students, and assignments.',
+      'Laravel and MySQL base for a learning platform, with sign-in and user roles.',
     tags: ['Laravel', 'MySQL', 'PHP'],
     tagColors: ['bg-danger', 'bg-info', 'bg-dark'],
     details:
-      'Role-based access control (Admin, Teacher, Student) with full CRUD operations and responsive Bootstrap UI.',
-    outcome: 'Deployed a working LMS handling multiple user roles.',
+      'Sign-in, profile pages, and separate dashboards for admin and instructor.',
+    outcome: 'Working base for sign-in and dashboards. Course features are not built yet.',
   },
 ]
 

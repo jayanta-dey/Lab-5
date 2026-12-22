@@ -141,7 +141,7 @@ const ContactForm = ({ onSuccess }) => {
             id="subject"
             name="subject"
             className="form-control"
-            placeholder="e.g. Internship Inquiry"
+            placeholder="e.g. Project Inquiry"
             value={fields.subject}
             onChange={handleChange}
           />

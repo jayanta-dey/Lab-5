@@ -56,7 +56,7 @@ const About = () => {
                   alt="Jayanta Dey"
                 />
                 <div className="mt-3">
-                  <span className="badge bg-primary me-1">CSE Student</span>
+                  <span className="badge bg-primary me-1">CSE Graduate</span>
                   <span className="badge bg-success">Laravel Dev</span>
                 </div>
               </div>
@@ -69,7 +69,7 @@ const About = () => {
                 </p>
 
                 <p style={{ lineHeight: 1.8 }}>
-                  I am a Computer Science and Engineering student at North South University,
+                  I am a Computer Science and Engineering graduate of North South University,
                   passionate about <strong>IT Audit</strong>, <strong>Data Management</strong>,
                   and <strong>Information Systems</strong>.
                 </p>
@@ -79,7 +79,6 @@ const About = () => {
                   <p className="mt-2 animate-fade-up" style={{ lineHeight: 1.8, color: 'var(--text-muted)' }}>
                     I have hands-on experience with Laravel, MySQL, and Excel. I enjoy building
                     data-driven web applications and applying machine learning to real-world problems.
-                    I am currently looking for internship opportunities in IT Audit and Data Management.
                   </p>
                 )}
 
@@ -193,7 +192,7 @@ const About = () => {
                           ['Full Name',            'Jayanta Dey'],
                           ['University',           'North South University'],
                           ['Degree',               'B.Sc in CSE'],
-                          ['Expected Graduation',  '2026'],
+                          ['Major',                'Artificial Intelligence'],
                         ].map(([key, val]) => (
                           <tr key={key}>
                             <td className="fw-semibold">{key}</td>

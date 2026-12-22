@@ -47,7 +47,7 @@ const Contact = () => {
             <div className="mt-2">
               <small style={{ opacity: 0.7, display: 'block', marginBottom: '8px' }}>Availability</small>
               <span className="badge" style={{ background: 'var(--accent)', color: '#fff' }}>
-                ✅ Open to Internships
+                ✅ Open to Work
               </span>
             </div>
           </div>

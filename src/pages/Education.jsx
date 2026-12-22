@@ -1,7 +1,7 @@
 // pages/Education.jsx
 
 const EDUCATION = [
-  { degree: 'B.Sc in CSE', sub: 'Computer Science & Engineering', institution: 'North South University', year: '2026', badge: 'bg-warning text-dark', result: 'Pending' },
+  { degree: 'B.Sc in CSE', sub: 'Computer Science & Engineering', institution: 'North South University', year: '', badge: 'bg-success', result: 'Completed' },
   { degree: 'HSC',         sub: 'Higher Secondary Certificate',   institution: 'RU College',             year: '2016', badge: 'bg-success',          result: 'GPA 5.00' },
   { degree: 'SSC',         sub: 'Secondary School Certificate',   institution: 'RU School',              year: '2014', badge: 'bg-success',          result: 'GPA 5.00' },
 ]
